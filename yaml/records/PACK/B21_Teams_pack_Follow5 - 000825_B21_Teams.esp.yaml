@@ -1,0 +1,125 @@
+form_id: "000825"
+form_version: 131
+eid: B21_Teams_pack_Follow5
+fields:
+- PackData:
+    GeneralFlags: 270352
+    Type: Package
+    PreferredSpeed: 1
+    InterruptFlags:
+    - RandomConversations
+    - ObserveCombatBehavior
+    - GreetCorpseBehavior
+    - ReactionToPlayerActions
+    - FriendlyFireComments
+    - AggroRadiusBehavior
+    - AllowIdleChatter
+    - WorldInteractions
+    - OffForImportantScene
+    - Unknown12
+    - Unknown13
+    - Unknown14
+    - Unknown15
+    - Unknown16
+- Schedule:
+    Month: 0
+    DayOfWeek: -1
+    Date: 0
+    Hour: -1
+    Minute: -1
+- CTDA:
+    raw_hex: 000000000000A0400E0000001C080001000000000000000000000000FFFFFFFF
+- OwnerQuest:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000800"
+- Counter:
+    DataInputCount: 5
+- PackageDatas:
+  - Type: SingleRef
+    Target:
+      TargetDataTarget:
+        variant: reference
+        value:
+          reference:
+            plugin: Fallout4.esm
+            object_id: "000014"
+  - Type: Float
+    Value:
+      variant: unknown
+      value: "00000843"
+  - Type: Float
+    Value:
+      variant: unknown
+      value: "0000A443"
+  - Type: Bool
+    Value:
+      variant: unknown
+      value: '01'
+  - Type: Bool
+    Value:
+      variant: unknown
+      value: '00'
+    UNAM: 0
+  - UNAM: 1
+  - UNAM: 2
+  - UNAM: 4
+  - UNAM: 6
+- Marker:
+  - 7
+- PackageDatas:
+  - Type: Stacked
+- ProcedureTrees:
+  - ConditionCount: 0
+    Root:
+      BranchCount: 1
+  - BranchType: Procedure
+    ConditionCount: 0
+    ProcedureType: Follow
+    FNAM: []
+    PKC2: 0
+  - PKC2: 1
+  - PKC2: 2
+  - PKC2: 4
+  - PKC2: 6
+  - PKC2: 6
+- PackageDatas:
+  - UNAM: 0
+    BNAM: Target
+    PNAM:
+    - Public
+  - UNAM: 1
+    BNAM: Min Radius
+    PNAM:
+    - Public
+  - UNAM: 2
+    BNAM: Max Radius
+    PNAM:
+    - Public
+  - UNAM: 4
+    BNAM: 'True'
+    PNAM: []
+  - UNAM: 6
+    BNAM: 'False'
+    PNAM: []
+- Onbegins:
+  - OnBeginMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0
+- Onends:
+  - OnEndMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0
+- Onchanges:
+  - OnChangeMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0

@@ -1,0 +1,13 @@
+form_id: "000810"
+form_version: 131
+eid: B21_Teams_msg_WaitMenu
+fields:
+- Description: Ready to move?
+- Name: Ally
+- Flags:
+  - MessageBox
+- ButtonText: Follow me
+- ButtonText: Carry equipment
+- ButtonText: Lead the team
+- ButtonText: Send home
+- ButtonText: Never mind

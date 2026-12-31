@@ -1,0 +1,1652 @@
+form_id: "000800"
+form_version: 131
+eid: B21_Teams_Quest
+fields:
+- VirtualMachineAdapter:
+    kind: vmad
+    Version: 6
+    Object Format: 2
+    Scripts:
+    - ScriptName: B21:B21_Teams_TeamScript
+      Properties:
+      - propertyName: Followers
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "0289E4"
+      - propertyName: TeamWaiting
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000803"
+      - propertyName: Experience
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "0002C9"
+      - propertyName: PlayerHasActiveCompanion
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "145867"
+      - propertyName: PlayerHasActiveDogmeatCompanion
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "145868"
+      - propertyName: HasBeenCompanionFaction
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "0A1B85"
+      - propertyName: DisallowedCompanionFaction
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "075D56"
+      - propertyName: HealCompanion
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: Fallout4.esm
+              object_id: "0A1B2E"
+      - propertyName: HomeBase
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000805"
+      - propertyName: TeamFollowMenu
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "00080F"
+      - propertyName: TeamWaitMenu
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000810"
+      - propertyName: TeamDriveMenu
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000812"
+      - propertyName: TeamFollowDriveMenu
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000813"
+      - propertyName: TeamDrives
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000811"
+      - propertyName: InteractionPerk
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000801"
+      - propertyName: OwnMenu
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000804"
+    size: 0
+    semantic_type: QUST
+- Name: Companion team
+- General:
+    Flags:
+    - RunOnce
+    Priority: 90
+- Marker: true
+- NextAliasID: 32
+- ALST: 0
+- ALID: Follower
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000807"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 1
+- ALID: WaitMarker
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 2
+- ALID: Follower1
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000808"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 3
+- ALID: WaitMarker1
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 4
+- ALID: Follower2
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000809"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 5
+- ALID: WaitMarker2
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 6
+- ALID: Follower3
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00080A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 7
+- ALID: WaitMarker3
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 8
+- ALID: Follower4
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00080B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 9
+- ALID: WaitMarker4
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 10
+- ALID: Follower5
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00080C"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 11
+- ALID: WaitMarker5
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 12
+- ALID: Follower6
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00080D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 13
+- ALID: WaitMarker6
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 14
+- ALID: Follower7
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00080E"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 15
+- ALID: WaitMarker7
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 16
+- ALID: Follower8
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000814"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 17
+- ALID: WaitMarker8
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 18
+- ALID: Follower9
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000815"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 19
+- ALID: WaitMarker9
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 20
+- ALID: Follower10
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000816"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 21
+- ALID: WaitMarker10
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 22
+- ALID: Follower11
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000817"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 23
+- ALID: WaitMarker11
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 24
+- ALID: Follower12
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000818"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 25
+- ALID: WaitMarker12
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 26
+- ALID: Follower13
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000819"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 27
+- ALID: WaitMarker13
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 28
+- ALID: Follower14
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00081A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 29
+- ALID: WaitMarker14
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true
+- ALST: 30
+- ALID: Follower15
+- FNAM:
+  - Optional
+  - AllowReserved
+  - Essential
+  - IsCompanion
+- KeywordCount: 3
+- Keywords:
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "123DD4"
+  - reference:
+      plugin: Fallout4.esm
+      object_id: "1D03E1"
+  - reference:
+      plugin: B21_Teams.esp
+      object_id: "000802"
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02AE58"
+- Spell:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "245FD6"
+- Faction:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "106C30"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00081B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082D"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000821"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000822"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000823"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000824"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000825"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000826"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000827"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000828"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000829"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082A"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "00082B"
+- Package:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000806"
+- ALED: true
+- ALST: 31
+- ALID: WaitMarker15
+- FNAM:
+  - Optional
+  - AllowReserved
+- ALED: true

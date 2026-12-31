@@ -1,0 +1,76 @@
+form_id: "00080D"
+form_version: 131
+eid: B21_Teams_pack_Wait6
+fields:
+- PackData:
+    Type: Package
+    PreferredSpeed: 2
+    InterruptFlags:
+    - AggroRadiusBehavior
+    GeneralFlags: 270336
+- Schedule:
+    Month: 0
+    DayOfWeek: -1
+    Date: 0
+    Hour: -1
+    Minute: -1
+- CTDA:
+    raw_hex: 000000000000803F0E00000003080001000000000000000000000000FFFFFFFF
+- OwnerQuest:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000800"
+- Counter:
+    DataInputCount: 4
+    PackageTemplate:
+      reference:
+        plugin: Fallout4.esm
+        object_id: "002CB0"
+    VersionCounterAutoincremented: 1
+- PackageDatas:
+  - Type: Location
+    Location:
+      Type: AliasReference
+      LocationValue:
+        variant: ref_alias
+        value: 13
+      Radius: 64
+  - Type: Bool
+    Value:
+      variant: unknown
+      value: '00'
+  - Type: Bool
+    Value:
+      variant: unknown
+      value: '00'
+  - Type: Bool
+    Value:
+      variant: unknown
+      value: '00'
+    UNAM: 1
+  - UNAM: 3
+  - UNAM: 5
+  - UNAM: 7
+- Marker:
+  - 8
+- Onbegins:
+  - OnBeginMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0
+- Onends:
+  - OnEndMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0
+- Onchanges:
+  - OnChangeMarker: true
+    INAM: null
+    PDTO:
+      Data:
+        variant: topic
+        value: 0

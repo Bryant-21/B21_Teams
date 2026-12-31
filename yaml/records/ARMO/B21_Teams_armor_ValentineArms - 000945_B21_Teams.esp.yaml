@@ -1,0 +1,23 @@
+form_id: "000945"
+form_version: 131
+eid: B21_Teams_armor_ValentineArms
+fields:
+# Worn by the player during Take control so the first-person arms match a synth member (src/ControlArms.cpp).
+- ObjectBounds: {}
+- BipedBodyTemplate:
+  - 34LHand
+  - 35RHand
+- Race:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "013746"
+- AddonIndex: 0
+- ArmorAddon:
+    reference:
+      plugin: B21_Teams.esp
+      object_id: "000942"
+- DATA:
+    Value: 0
+    Weight: 0.0
+- FNAM: {}
+flags: "00000004"

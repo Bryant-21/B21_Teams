@@ -1,0 +1,13 @@
+form_id: "00080F"
+form_version: 131
+eid: B21_Teams_msg_FollowMenu
+fields:
+- Description: What do you need?
+- Name: Ally
+- Flags:
+  - MessageBox
+- ButtonText: Wait here
+- ButtonText: Carry equipment
+- ButtonText: Lead the team
+- ButtonText: Send home
+- ButtonText: Never mind

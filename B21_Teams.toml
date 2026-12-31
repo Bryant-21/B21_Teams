@@ -1,0 +1,140 @@
+# B21_Teams settings. MOD SETTINGS > Fusion > Teams edits this file; changes apply within a second.
+# The key that makes a companion the lead is set on that page too, and saved in FusionUI.toml.
+[Companions]
+# One lead companion plus companions in light slots. false = companions work as in the base game; the team HUD still shows them.
+bMultipleCompanions = true
+# Light slots beside the lead and Dogmeat, 1-16. Lowering it sends the extra ones home.
+iLightCompanionSlots = 16
+# Let nearby light companions speak their own recorded responses in conversations.
+bCompanionInterjections = false
+# Move distant followers behind you in the same interior or worldspace.
+bUnstickMembers = true
+# Distance in game units, 1000-8000.
+iUnstickDistance = 3000
+# Include the lead and Dogmeat in distance catch-up.
+bUnstickLead = false
+# close|medium|far. Applies to light members on foot.
+sFollowDistance = "medium"
+# normal|wedge|cross|line|column. Arrange light members outdoors. Follow distance controls spacing.
+sFormation = "normal"
+# normal|off|likes|flipped. How what you do changes the lead's and light members' affinity: off = no change, likes = dislikes
+# are ignored, flipped = likes and dislikes swap. A member's own choice in the team menu comes first; affinity they have stays.
+sAffinityMode = "normal"
+# Vary the follow radius by slot to reduce crowding.
+bStaggerFollow = true
+# Extra capacity per light member, 0-500. Zero keeps their normal limit.
+iMemberCarryBonus = 0
+# RECRUIT on a friendly adult settler (named ones and the unique settlement merchants too), or Team orders aimed at
+# one, takes them into a light slot. One trading at their stall shows TRADE instead; use Team orders. Not companions, children, or anyone a quest still holds. They keep their
+# settlement and job, never lead, have no affinity or comments, and Send home walks them back.
+bRecruitSettlers = true
+# Actors never counted as team members: ObjectID:Plugin of an NPC or placed actor, comma-separated.
+sTeamIgnore = "00797B:otm06_remnantcompanion.esm,00797C:otm06_remnantcompanion.esm"
+# Each companion on the team lends you two Fallout 4 perks while they stay: their companion perk (Gift of Gab...), once
+# their affinity is high enough to earn it, and
+# one rank above yours of a fitting chart perk (Nick: Hacker). Lent ranks go back when they leave; yours stay. The team HUD shows them.
+bShareFo4Perks = false
+# A Skyrim or Fallout New Vegas/Fallout 3 character (Northern Fables or Legends of the Wasteland running that game's
+# perks) is lent a fitting perk of that game instead (Boone: Sniper, Lydia: Shield Wall), one rank above yours.
+bShareGamePerks = false
+
+[Commands]
+# Team orders opens with Y on keyboard. Change the key or bind a controller button in Fusion Settings.
+bTeamOrders = true
+# Aim at a frame to choose who enters it.
+bPowerArmorOrders = true
+# Send home asks where: a settlement you pick, the member's own home, or the settlement you stand in.
+bSendHomeChoice = false
+# Beta: play as a team member from the team menu or the Switch control key. Turning it off returns you to your character.
+betaTeamControl = false
+
+[Tweaks]
+# Lead, Dogmeat and light members; followers of other follower systems are left alone unless said otherwise.
+# Members' shots use up no ammunition.
+bUnlimitedAmmo = false
+# Power armor pieces members wear lose no condition.
+bNoPowerArmorDamage = false
+# Members take no damage from falls.
+bNoFallDamage = false
+# Members respond to your hits like anyone else you shoot. false: as in the base game, they ignore your hits.
+bFriendlyFire = false
+# Members are not essential or protected and can die. Off, or once they leave, the game's own rule is back.
+# Not for members another mod manages through the Teams API.
+bMortalMembers = false
+# Members draw and holster their weapons when you do; one in combat keeps theirs out.
+bSyncWeaponDraw = false
+# Drawing your weapon brings distant following members, the lead and Dogmeat included, to your side.
+bCatchUpOnDraw = false
+# Members, the lead included, enter nearby free frames when you enter power armor and exit when you do. Needs bPowerArmorOrders.
+bSyncPowerArmor = false
+# Members carry up to 2000 before iMemberCarryBonus. Removed when they leave.
+bPackMule = false
+# Count each member's kills (other follower systems' followers too), shown in their status and Pip-Boy STAT > TEAM.
+bKillTracker = false
+
+[Care]
+# Let teammates and the player help downed members.
+bReviveMembers = true
+# Seconds before an unaided member can recover after combat.
+iSelfReviveSeconds = 20
+# Automatic recovery consumes a stimpak or robot repair kit from the downed member.
+bReviveUsesItems = false
+# Revived members get up with 30% health instead of the game's full health. Dogmeat always gets full health.
+bReviveLowHealth = false
+# Include the lead and Dogmeat.
+bReviveLead = false
+
+[Outfits]
+# Save what a member wears as combat, town and home outfits.
+bMemberOutfits = false
+# Change outfits as combat and location change.
+bAutoSwitchOutfits = true
+# Default for members without a personal helmet preference.
+bHideHelmetOutOfCombat = false
+
+[HUD]
+# Team rows (health, radiation) over the health bar; Fusion HUD draws them.
+bCompanionHUD = true
+# Still portraits rendered from each companion's current appearance and equipment.
+bCompanionPortraits = true
+# rendered|custom|random. custom: the lists in F4SE/Plugins/B21_Teams_Icons
+# (merged in filename order); random: a random icon from B21_Teams/Icons/FO76 (BACUP fills it from your Fallout 76).
+# A companion a list misses gets a random icon, kept in B21_Teams_IconLedger.json; with no icons, the rendered portrait.
+sCompanionPortraitSource = "rendered"
+# With Companion Status Enhanced (or its Portraits Overhaul) installed, its icons stand in for the portraits of the
+# companions it has one for. Only a Custom list entry comes first; the icons are converted from your installed copy.
+bCompanionCSEIcons = true
+# A speaker icon on a member's row while they speak: dialogue, combat lines, idle chatter. Checked twice a second.
+bCompanionSpeakingIcon = false
+# A picture of each member's equipped weapon beside their row, drawn like the weapon condition art.
+bCompanionWeaponIcon = true
+# One icon on each member's row: downed, attacking, driving, riding, holding position or busy. Following shows none.
+bCompanionStatusIcons = true
+# A thin action point bar under each member's health bar.
+bCompanionAPBar = false
+# How many stimpaks each member carries, under their health bar.
+bCompanionStimpakCount = false
+# How many grenades and mines each member carries, under their health bar.
+bCompanionGrenadeCount = false
+# Portraits only, each with a health/radiation bar (square) or ring (circle); names and bars hidden.
+bCompanionCompactHUD = false
+# realistic|cartoon|hudtint|silhouette|greyscale. HUD tint and silhouette are drawn in the HUD color; greyscale keeps HUD tint's greys.
+sCompanionPortraitStyle = "realistic"
+# square|rounded|circle. Rounded is a square with softly rounded corners.
+sCompanionPortraitShape = "rounded"
+# Portrait size in percent: 50|75|100|125|150|200. The name and health bar move aside to make room.
+iCompanionPortraitSize = 100
+# shoulders|headshot. Headshot zooms in on the face.
+sCompanionPortraitFraming = "headshot"
+# Rendered portraits turn the companion's head and eyes to look straight at you.
+bCompanionPortraitFaceCamera = false
+# HUD-colored outline around each portrait.
+bCompanionPortraitBorder = true
+# The portrait border fades outward instead of a hard line.
+bCompanionPortraitSoftBorder = false
+# Drop shadow: the companion's shape, or the tile when a background is on.
+bCompanionPortraitShadow = true
+# Tile behind each portrait: none|grey|hud|solidgrey|solidhud. Grey and hud are see-through.
+sCompanionPortraitBackground = "grey"
+# Opacity of that tile and of its drop shadow, in percent: 0-100. 100 is each background's own look (the solid ones opaque).
+iCompanionPortraitBackgroundOpacity = 100

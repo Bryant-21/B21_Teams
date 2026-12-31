@@ -1,0 +1,14 @@
+form_id: "000812"
+form_version: 131
+eid: B21_Teams_msg_DriveMenu
+fields:
+- Description: What do you need?
+- Name: Ally
+- Flags:
+  - MessageBox
+- ButtonText: Wait here
+- ButtonText: Carry equipment
+- ButtonText: Lead the team
+- ButtonText: Send home
+- ButtonText: Stop driving
+- ButtonText: Never mind

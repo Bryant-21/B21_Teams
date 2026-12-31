@@ -1,0 +1,117 @@
+form_id: "000801"
+form_version: 131
+eid: B21_Teams_perk_Interaction
+fields:
+- VirtualMachineAdapter:
+    kind: vmad
+    Version: 6
+    Object Format: 2
+    Scripts:
+    - ScriptName: B21:B21_Teams_Interaction
+      Properties:
+      - propertyName: Team
+        Type: Object
+        Flags: 1
+        Value:
+          Alias: -1
+          FormID:
+            reference:
+              plugin: B21_Teams.esp
+              object_id: "000800"
+    size: 0
+    semantic_type: PERK
+- Name: Team interaction
+- DATA:
+    NumRanks: 1
+    Hidden: true
+- PRKE:
+    Type: EntryPoint
+- EffectData:
+    variant: entry_point
+    value:
+      EntryPointEntryPoint: Activate
+      EntryPointFunction: AddActivateChoice
+      EntryPointPerkConditionTabCount: 2
+- RunOnTabIndex: 1
+# A light slot or CurrentCompanionFaction. Only the lead and light slots grant
+# TeammateReadyWeapon_DO, so Dogmeat keeps his vanilla prompt.
+- CTDA:
+    raw_hex: 010000000000803F3002000002080001000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 000000000000803F47000000013C0200000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 000000000000803F30020000E1031D00000000000000000000000000FFFFFFFF
+# Target GetValue B21_Teams_av_OwnMenu == 0: not a member another mod gives its own menu
+- CTDA:
+    raw_hex: 00000000000000000E00000004080001000000000000000000000000FFFFFFFF
+# Leave the button free for recovery or the game's active command mode.
+- CTDA:
+    raw_hex: 00000000000000004402000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000007B02000000000000000000000000000000000000FFFFFFFF
+- Type: 4
+- PerkEntryIDUnique: 0
+- ButtonLabel: TEAM
+- ScriptFlags: []
+- EndMarker: true
+- PRKE:
+    Type: EntryPoint
+- EffectData:
+    variant: entry_point
+    value:
+      EntryPointEntryPoint: Activate
+      EntryPointFunction: AddActivateChoice
+      EntryPointPerkConditionTabCount: 2
+- RunOnTabIndex: 1
+# Teams marks only eligible patients, including the lead and Dogmeat when opted in.
+- CTDA:
+    raw_hex: 000000000000803F0E00000000090001000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 000000000000803F4402000000000000000000000000000000000000FFFFFFFF
+- Type: 4
+- PerkEntryIDUnique: 1
+- ButtonLabel: HELP UP
+- ScriptFlags: []
+- EndMarker: true
+- PRKE:
+    Type: EntryPoint
+- EffectData:
+    variant: entry_point
+    value:
+      EntryPointEntryPoint: Activate
+      EntryPointFunction: AddActivateChoice
+      EntryPointPerkConditionTabCount: 2
+- RunOnTabIndex: 1
+# [Companions] bRecruitSettlers: a living, friendly adult settler (WorkshopNPCFaction) who is nobody's teammate and
+# never was a companion. The plugin checks the rest (quest aliases, companion script) when it is chosen.
+- CTDA:
+    raw_hex: 000000000000803F47000000F3370300000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 000000000000000047000000851B0A00000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 0000000000000000C501000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000006D01000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000002E00000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 0000000000000000CF02000014000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 000000000000803F4A0000002E080001000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000004E02000000000000000000000000000000000000FFFFFFFF
+# Target GetValue B21_Teams_av_OwnMenu == 0: with a second choice listed the prompt shows neither.
+- CTDA:
+    raw_hex: 00000000000000000E00000004080001000000000000000000000000FFFFFFFF
+# GetOffersServicesNow == 0: a listed RECRUIT makes Fusion's Quick Trade drop TRADE. Team orders still recruits a vendor.
+- CTDA:
+    raw_hex: 0000000000000000FF00000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000004402000000000000000000000000000000000000FFFFFFFF
+- CTDA:
+    raw_hex: 00000000000000007B02000000000000000000000000000000000000FFFFFFFF
+- Type: 4
+- PerkEntryIDUnique: 2
+- ButtonLabel: RECRUIT
+- ScriptFlags: []
+- EndMarker: true

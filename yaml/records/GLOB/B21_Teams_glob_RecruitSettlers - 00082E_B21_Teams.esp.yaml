@@ -1,0 +1,11 @@
+form_id: "00082E"
+form_version: 131
+eid: B21_Teams_glob_RecruitSettlers
+# 1 while [Companions] bRecruitSettlers is on: the plugin keeps it in step with the TOML, and the RECRUIT entry of
+# B21_Teams_perk_Interaction shows only then.
+fields:
+- Type:
+    value: 115
+    enum: GLOB.FNAM.type
+    scope: scoped
+- Value: 0.0

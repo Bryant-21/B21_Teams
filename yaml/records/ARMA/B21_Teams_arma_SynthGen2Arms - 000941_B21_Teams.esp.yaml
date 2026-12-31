@@ -1,0 +1,29 @@
+form_id: "000941"
+form_version: 131
+eid: B21_Teams_arma_SynthGen2Arms
+fields:
+# First-person arms for Take control. The meshes ship in Fusion Framework's BA2.
+- BipedBodyTemplate:
+  - 34LHand
+  - 35RHand
+- RNAM:
+    reference:
+      plugin: Fallout4.esm
+      object_id: 10BD65
+- Data: {}
+- BipedModels:
+  - MOD2: FusionFramework\1stPerson\SynthGen2Arms.nif
+    MO2F:
+    - Has1stPersonModel
+    MOD3: FusionFramework\1stPerson\SynthGen2Arms.nif
+    MO3F:
+    - Has1stPersonModel
+- 1stPersons:
+  - MOD4: FusionFramework\1stPerson\SynthGen2Arms.nif
+    MO4T: {}
+    MOD5: FusionFramework\1stPerson\SynthGen2Arms.nif
+    MO5T: {}
+- MODL:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "013746"

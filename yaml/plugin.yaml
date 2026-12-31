@@ -1,0 +1,20 @@
+format_version: 1
+plugin: B21_Teams.esp
+game: fo4
+header_size: 24
+header:
+  version: 1.0
+  num_records: 0
+  next_object_id: "000950"
+  author: B21
+  description: "Lead companion, Dogmeat and up to sixteen light companions as one team"
+  masters:
+  - Fallout4.esm
+  master_sizes:
+  - 0
+  overridden_forms: []
+  version_control: 0
+  flags:
+  - LightPlugin
+  extra_subrecords: []
+  form_version: 131

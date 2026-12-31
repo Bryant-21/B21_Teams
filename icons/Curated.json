@@ -1,0 +1,4 @@
+{
+  "_comment": "B21_Teams' curated companion icons (sCompanionPortraitSource = \"curated\"). Each entry: the companion's base NPC (plugin + formId) and an image relative to this file's folder, Data/F4SE/Plugins/B21_Teams/Icons; FO76/ holds the Fallout 76 player icons BACUP copies from the player's own install, as <texture name>.png. '_name' is for people reading the file. A companion missing here, or whose image is missing, gets a random icon.",
+  "icons": []
+}
